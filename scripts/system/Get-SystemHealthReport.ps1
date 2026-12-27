@@ -37,10 +37,13 @@
     .\Get-SystemHealthReport.ps1 -Hours 72 -OutputPath C:\Temp\health.html
 
 .NOTES
-    Author : Jeff Gilles (github.com/jgilles-azure)
+    Author : Jeff Jean Gilles (github.com/jgilles-azure)
     Safety : Read-only. Queries CIM, the registry and event logs; changes nothing.
     Run as Administrator for complete event log and Defender results.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/powershell-toolkit
+
 [CmdletBinding()]
 param(
     [ValidateRange(1, 720)]

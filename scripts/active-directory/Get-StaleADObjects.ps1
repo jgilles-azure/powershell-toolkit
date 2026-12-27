@@ -43,9 +43,12 @@
     .\Get-StaleADObjects.ps1 -ObjectType User -SearchBase 'OU=Staff,DC=contoso,DC=local'
 
 .NOTES
-    Author : Jeff Gilles (github.com/jgilles-azure)
+    Author : Jeff Jean Gilles (github.com/jgilles-azure)
     Safety : Read-only. Requires only Domain Users read access.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/powershell-toolkit
+
 [CmdletBinding()]
 param(
     [ValidateRange(1, 3650)]

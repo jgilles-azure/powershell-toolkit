@@ -34,9 +34,12 @@
     .\Get-M365LicenseReport.ps1 -IncludeSignInActivity -InactiveDays 90 -ExportFolder C:\Temp\licenses
 
 .NOTES
-    Author : Jeff Gilles (github.com/jgilles-azure)
+    Author : Jeff Jean Gilles (github.com/jgilles-azure)
     Safety : Read-only. Graph scopes: User.Read.All, Organization.Read.All (+ AuditLog.Read.All).
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/powershell-toolkit
+
 [CmdletBinding()]
 param(
     [switch]$IncludeSignInActivity,

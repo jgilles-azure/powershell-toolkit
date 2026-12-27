@@ -50,9 +50,12 @@
     .\Test-NetworkPath.ps1 fileserver01 -Port 445 -PassThru | Export-Csv .\path-test.csv -NoTypeInformation
 
 .NOTES
-    Author : Jeff Gilles (github.com/jgilles-azure)
+    Author : Jeff Jean Gilles (github.com/jgilles-azure)
     Safety : Read-only. Sends ping, TCP connect and TTL-limited ping packets only.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/powershell-toolkit
+
 [CmdletBinding()]
 param(
     [Parameter(Mandatory, Position = 0)]

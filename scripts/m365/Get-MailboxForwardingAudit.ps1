@@ -36,10 +36,13 @@
     .\Get-MailboxForwardingAudit.ps1 -IncludeInboxRules -ExportPath .\forwarding-audit.csv
 
 .NOTES
-    Author : Jeff Gilles (github.com/jgilles-azure)
+    Author : Jeff Jean Gilles (github.com/jgilles-azure)
     Safety : Read-only. Uses Get-* cmdlets only.
     Roles  : View-Only Organization Management or higher.
 #>
+
+# Copyright (c) 2026 Jeff Jean Gilles. MIT License. https://github.com/jgilles-azure/powershell-toolkit
+
 [CmdletBinding()]
 param(
     [switch]$IncludeInboxRules,
